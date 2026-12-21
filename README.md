@@ -106,7 +106,7 @@ Everything is saved only in your browser (localStorage). Nothing is sent anywher
 
 ## The series
 
-- **#1** I Ching Clock
+- **#1** [I Ching Clock](https://github.com/flowstarts2020/iching-clock)
 - **#2** [Bible Scripture Clock](https://github.com/flowstarts2020/scripture-clock)
 - **#3** [Probation Clock](https://github.com/flowstarts2020/probation-clock)
 - **#4** [Rise Again Clock](https://github.com/flowstarts2020/rise-again-clock)
