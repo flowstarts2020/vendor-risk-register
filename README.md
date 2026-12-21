@@ -1,0 +1,121 @@
+# Vendor Risk Register
+
+**Build #6b** in my build-in-public series. It's the sister build to [#6a Personal Vulnerability Register](https://github.com/flowstarts2020/personal-vulnerability-register), applying the same register to third-party vendors.
+
+> Your vendor's weakness is your breach. Map the dependency, contain the blast radius, keep the evidence.
+
+**Live:** https://flowstarts2020.github.io/vendor-risk-register/
+
+## Why this build
+
+Many of the breaches in my [#5 Singapore Cyber Incidents Tracker](https://flowstarts2020.github.io/sg-cyber-incidents/) were traced to a vendor rather than the organisation itself. This register starts from those cases. Each sample entry turns one disclosed incident pattern into the controls that would have reduced it.
+
+| Case in the tracker | Vendor pattern | Control it points to |
+|---|---|---|
+| Robinsons, Beyond The Vines, IKEA via Yotpo | One SaaS breach reached several merchants | Concentration risk: map which vendors many firms share |
+| Koufu (EAT app) | Archived backup at a **former** IT vendor | Offboarding: data return and a deletion certificate |
+| Chan Brothers | Third-party booking server held passport details | Data minimisation, and encryption at rest |
+| Singapore Airlines via Amadeus | Shared industry platform | Notification clause covering platform-wide incidents |
+| SATS via Tappee | Vendor-built customer app | Security testing before go-live, plus a patching SLA |
+| Swee Lee | Provider confirmed the download days later | Notification timelines written into the contract |
+| Parking.sg | Misconfigured third-party login service | Configuration review of every integration |
+
+Cases are as publicly disclosed and listed in the tracker. The ratings and controls in the samples are illustrative, not assessments of the named organisations.
+
+## What it does
+
+- **Register:** each vendor gets an ID (V-01, V-02...), what it holds or runs for you, an optional case or contract reference, exposure and data impact from 1 to 3, controls, evidence, and a status: New, Assessing, Controls in place, or Resilient.
+- **Risk rating:** exposure × data impact. 6 and above is High, 3 to 4 is Medium, 1 to 2 is Low.
+- **Heat map:** a 3×3 grid of data impact against exposure.
+- **Lesson to control:** shows the latest resilient vendor, from vendor to control to what makes it resilient.
+- **Next review date**, a status filter, and print or save as PDF.
+- **Export and import** as JSON, plus a downloadable offline copy.
+
+### Rating guide
+
+| Score | Exposure (likelihood) | Data impact |
+|---|---|---|
+| **1** | Internal or single-tenant, little internet exposure | No personal data |
+| **2** | Internet-facing service | Contact details (names, emails, phone numbers) |
+| **3** | Shared multi-tenant platform, or past incidents | NRIC, passport, financial or health data |
+
+## Review schedule
+
+Review by risk tier, and review again whenever something changes.
+
+```mermaid
+flowchart TB
+    H["🔴 High · quarterly<br/>Evidence refreshed yearly"] --> M["🟡 Medium · yearly"]
+    M --> L["🟢 Low · every 2 years"]
+```
+
+```mermaid
+flowchart LR
+    E["⚡ Review now,<br/>whatever the tier"] --> E1["Vendor discloses an incident"]
+    E --> E2["Contract renewal"]
+    E --> E3["New data or scope shared"]
+    E --> E4["Offboarding: confirm deletion"]
+```
+
+| Tier | Review | What to check |
+|---|---|---|
+| **High** | Quarterly | Access list, incident notices, open findings. Refresh SOC 2 or ISO 27001 evidence yearly |
+| **Medium** | Yearly | Evidence still current, data shared still needed |
+| **Low** | Every 2 years | Still in use? Still low exposure? |
+| **Any tier** | On an event | Vendor incident, renewal, new data shared, offboarding |
+
+### Status path
+
+```mermaid
+flowchart TB
+    N["New"] -->|due diligence started| A["Assessing"]
+    A -->|controls agreed and evidenced| C["Controls in place"]
+    C -->|tested, evidence current| R["🛡️ Resilient"]
+    C -.->|incident or lapsed evidence| A
+```
+
+## Make it your own copy
+
+Every visitor already gets a private register that lives only in their own browser.
+
+```mermaid
+flowchart LR
+    S["Your own copy"] --> A["1 · Live page<br/>saved in your browser"]
+    S --> B["2 · Download<br/>works offline"]
+    S --> C["3 · Export / Import<br/>backup or move"]
+    S --> D["4 · Fork<br/>host your own"]
+```
+
+| Option | Best for | Steps |
+|---|---|---|
+| **1. Use the live page** | Trying it out | Open the [live link](https://flowstarts2020.github.io/vendor-risk-register/), click **Clear samples and start my own**, then add your vendors. |
+| **2. Download the app** | Offline use, extra privacy | In **Your data**, click **Download the app (works offline)** and open the saved `.html` file. Keep using the same file each time. |
+| **3. Export and import** | Backups, switching devices | **Export register (JSON)**, then **Import register** on the other device. |
+| **4. Fork or template** | Customising it for a team | **Fork** (or **Use this template**), then **Settings → Pages**, deploy from `main` / root. |
+
+### Good to know
+
+- **Each browser is a separate register.** Use Export and Import to move it.
+- **Clearing browser data deletes the register.** Export first.
+- **Never commit an exported register to a public repo.** Vendor names, contract terms and findings are usually confidential.
+- **For real company vendors,** follow your organisation's policy on where vendor risk data may be kept. Option 2 on a managed device is the safest choice here.
+
+## Privacy
+
+Everything is saved only in your browser (localStorage). Nothing is sent anywhere. The page has a strict Content Security Policy with no outside scripts, fonts or network requests, and all text you enter is rendered as plain text.
+
+## The series
+
+- **#1** I Ching Clock
+- **#2** [Bible Scripture Clock](https://github.com/flowstarts2020/scripture-clock)
+- **#3** [Probation Clock](https://github.com/flowstarts2020/probation-clock)
+- **#4** [Rise Again Clock](https://github.com/flowstarts2020/rise-again-clock)
+- **#5** [Singapore Cyber Incidents Tracker](https://github.com/flowstarts2020/sg-cyber-incidents)
+- **#6a** [Personal Vulnerability Register](https://github.com/flowstarts2020/personal-vulnerability-register)
+- **#6b** Vendor Risk Register (this build)
+
+## Note
+
+This is a learning and planning tool, not a vendor assessment, audit opinion or legal advice.
+
+*Fearless in goals, shameless in authenticity.*
