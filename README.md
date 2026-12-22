@@ -43,19 +43,13 @@ Cases are as publicly disclosed and listed in the tracker. The ratings and contr
 
 Review by risk tier, and review again whenever something changes.
 
-```mermaid
-flowchart TB
-    H["🔴 High · quarterly<br/>Evidence refreshed yearly"] --> M["🟡 Medium · yearly"]
-    M --> L["🟢 Low · every 2 years"]
-```
+<p align="center">
+  <img src="images/review-schedule.svg" width="460" alt="Review by risk tier: High, quarterly, with evidence refreshed yearly. Medium, yearly. Low, every 2 years.">
+</p>
 
-```mermaid
-flowchart LR
-    E["⚡ Review now,<br/>whatever the tier"] --> E1["Vendor discloses an incident"]
-    E --> E2["Contract renewal"]
-    E --> E3["New data or scope shared"]
-    E --> E4["Offboarding: confirm deletion"]
-```
+<p align="center">
+  <img src="images/review-now.svg" width="460" alt="Review now, whatever the tier, when: 1. the vendor discloses an incident. 2. a contract is up for renewal. 3. new data or scope is shared. 4. a vendor is offboarded, to confirm deletion.">
+</p>
 
 | Tier | Review | What to check |
 |---|---|---|
@@ -66,25 +60,17 @@ flowchart LR
 
 ### Status path
 
-```mermaid
-flowchart TB
-    N["New"] -->|due diligence started| A["Assessing"]
-    A -->|controls agreed and evidenced| C["Controls in place"]
-    C -->|tested, evidence current| R["🛡️ Resilient"]
-    C -.->|incident or lapsed evidence| A
-```
+<p align="center">
+  <img src="images/status-path.svg" width="460" alt="Status path: New. When due diligence has started, Assessing. When controls are agreed and evidenced, Controls in place. When tested with current evidence, Resilient. After an incident or lapsed evidence at Controls in place, go back to Assessing.">
+</p>
 
 ## Make it your own copy
 
 Every visitor already gets a private register that lives only in their own browser.
 
-```mermaid
-flowchart LR
-    S["Your own copy"] --> A["1 · Live page<br/>saved in your browser"]
-    S --> B["2 · Download<br/>works offline"]
-    S --> C["3 · Export / Import<br/>backup or move"]
-    S --> D["4 · Fork<br/>host your own"]
-```
+<p align="center">
+  <img src="images/own-copy.svg" width="460" alt="Four ways to keep your own copy: 1. Live page, saved in your browser. 2. Download, works offline. 3. Export and import, to back up or move. 4. Fork, to host your own.">
+</p>
 
 | Option | Best for | Steps |
 |---|---|---|
