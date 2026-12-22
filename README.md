@@ -113,6 +113,7 @@ Everything is saved only in your browser (localStorage). Nothing is sent anywher
 - **#5** [Singapore Cyber Incidents Tracker](https://github.com/flowstarts2020/sg-cyber-incidents)
 - **#6a** [Personal Vulnerability Register](https://github.com/flowstarts2020/personal-vulnerability-register)
 - **#6b** Vendor Risk Register (this build)
+- **#7** [Advice Audit Register](https://github.com/flowstarts2020/advice-audit-register)
 
 ## Note
 
