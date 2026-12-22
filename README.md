@@ -64,6 +64,14 @@ Review by risk tier, and review again whenever something changes.
   <img src="images/status-path.svg" width="460" alt="Status path: New. When due diligence has started, Assessing. When controls are agreed and evidenced, Controls in place. When tested with current evidence, Resilient. After an incident or lapsed evidence at Controls in place, go back to Assessing.">
 </p>
 
+## The weekly breach agent
+
+The review schedule says to review a vendor when it discloses an incident. An AI agent (Claude) helps me notice when that happens. Every Monday, from 28 December 2026, it checks Microsoft, Google, AWS, Cloudflare and Okta for new incidents and sends me a short alert with sources.
+
+- **It suggests a review, and I decide the rating.** It cannot see or change the register.
+- **It runs for me only.** The app has no AI inside, and visitors do not get alerts.
+- **You can set up your own.** The full instructions are in [agents/weekly-vendor-breach-agent.md](agents/weekly-vendor-breach-agent.md).
+
 ## Make it your own copy
 
 Every visitor already gets a private register that lives only in their own browser.
