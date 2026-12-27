@@ -107,8 +107,9 @@ Everything is saved only in your browser (localStorage). Nothing is sent anywher
 - **#5** [Singapore Cyber Incidents Tracker](https://github.com/flowstarts2020/sg-cyber-incidents)
 - **#6a** [Personal Vulnerability Register](https://github.com/flowstarts2020/personal-vulnerability-register)
 - **#6b** Vendor Risk Register (this build)
-- **#7a** [Action Sprint](https://github.com/flowstarts2020/action-sprint)
-- **#7b** [Advice Audit Register](https://github.com/flowstarts2020/advice-audit-register)
+- **#7** [Heightened Alert Readiness Check](https://github.com/flowstarts2020/heightened-alert-check)
+- **#8a** [Action Sprint](https://github.com/flowstarts2020/action-sprint)
+- **#8b** [Advice Audit Register](https://github.com/flowstarts2020/advice-audit-register)
 
 ## Note
 
